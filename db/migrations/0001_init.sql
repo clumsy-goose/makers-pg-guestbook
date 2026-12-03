@@ -12,7 +12,7 @@ create table if not exists public.users (
   email text unique not null,
   display_name text,
   created_at timestamptz not null default now()
-);
+
 
 -- Password hashes accessible only via the server secret key (sk_)
 create table if not exists public.credentials (
